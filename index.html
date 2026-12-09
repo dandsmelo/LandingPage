@@ -1,115 +1,188 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" type="text/css" href="style.css">
-    <title>Dandara Melo</title>
+    <meta name="description"
+        content="Portfólio de Dandara Melo, desenvolvedora de software. Conheça meus projetos, experiências e tecnologias.">
+    <meta name="author" content="Dandara Melo">
+    <meta name="theme-color" content="#0D0D12">
+    <title>Dandara Melo | Desenvolvedora de Software</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+    <script src="script.js" defer></script>
 </head>
+
 <body>
-    <nav id="navbar">
-            <a href="#divhome" class="line">Home</a>
-            <a href="#divaboutme" class="line">Sobre mim</a>
-            <a href="#tech" class="line">Tecnologias</a>
-            <a href="#proj" class="line">Projetos</a>
-            <a href="#cont" class="line">Contato</a>
-    </nav>
-    <div id="home">
-        <div class="home-div">
-            <h1><a name="divhome">Dandara Melo</a></h1>
-            <label id="occupation">Dev. Software & Designer</label><br>
-            <button id="download_cv">Download CV</button>
-        </div>
-        <div class="home-div">
-            <span id="circle-img">
-                <img src="Dandsphoto.jpg" id="dandsimg">
-            </span>
-        </div>
-    </div>
 
-    <div id="about-me">
-        <div id="block">
-            <h2><a name="divaboutme">Sobre mim</a></h2>
+    <header>
+        <nav id="navbar" aria-label="Navegação principal">
 
-            <p>Sou formada no técnico em Desenvolvimento de Sistemas pela Etec JK e estudante de Desenvolvimento de Software na Fatec Diadema. Busco aprender e me desenvolver cada vez mais na área da tecnologia.</p>
-            <p>Gosto de aprender coisas novas que me desafiem e me façam sair da zona de conforto. Costumo tomar a iniciativa nos projetos em que estou envolvida, sendo proativa, comunicativa e persistente. Tenho o hábito de manter as coisas organizadas e gosto de auxiliar aqueles que estão ao meu redor, procurando sempre ter um bom relacionamento interpessoal.</p>
-        </div>
-    </div>
-    <div id="skills-container">
-        <h2><a name="tech">Tecnologias</a></h2>
-        <div class="line-box">
+            <a href="#home" class="line">Home</a>
+            <a href="#about-me" class="line">Sobre mim</a>
+            <a href="#experience" class="line">Experiência</a>
+            <a href="#skills" class="line">Tecnologias</a>
+            <a href="#projects" class="line">Projetos</a>
+            <a href="#contact" class="line">Contato</a>
 
-            <div class="box">
-                <img src="download-removebg-preview (4).png" title="python">
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="home" aria-labelledby="home-title">
+
+            <div class="home-div">
+
+                <h1 id="home-title">Dandara Melo</h1>
+
+                <p id="occupation">
+                    Desenvolvedora de Software & Designer
+                </p>
+
+                <a href="assets/DANDARA-SILVA-MELO.pdf" id="download-cv" download>
+                    Download CV
+                </a>
+
             </div>
 
-            <div class="box">
-                <img src="javascript.png" id="jsimg" title="javascript">
+            <div class="home-div">
+
+                <div id="circle-img">
+                    <img src="assets/Dandsphoto.jpg" id="dandsimg" alt="Foto de Dandara Melo">
+                </div>
+
             </div>
 
-            <div class="box">
-                <img src="html.png" id="htmlimg" title="html">
+        </section>
+
+        <section id="about-me" aria-labelledby="about-title">
+
+            <div id="about-me-content">
+
+                <h2 id="about-title">Sobre mim</h2>
+                <p>
+                    Sou desenvolvedora fullstack, formada no técnico em Desenvolvimento de Sistemas pela Etec JK e
+                    graduada em Desenvolvimento de Software pela Fatec Diadema. Atualmente, atuo no InCor no
+                    desenvolvimento de aplicações completas, com foco maior em frontend, mas também atuando no backend e
+                    banco de dados.
+                </p>
+                <p>
+                    No dia a dia, utilizo principalmente TypeScript e trabalho com tecnologias como React e Node.js.
+                    Gosto de construir aplicações pensando não só em funcionalidade, mas também em organização,
+                    escalabilidade e experiência do usuário. Também tenho interesse pela parte de design e prototipação,
+                    o que me ajuda a ter uma visão mais completa do produto.
+                </p>
+                <p>
+                    Sou uma pessoa proativa e gosto de participar de verdade dos projetos, contribuindo com minhas
+                    ideias, melhorias e soluções. Me comunico bem em equipe e valorizo ambientes colaborativos. Estou
+                    sempre buscando evoluir, seja aprendendo algo novo ou enfrentando desafios que me tirem da zona de
+                    conforto.
+                </p>
+
             </div>
 
-            <div class="box">
-                <img src="html.png" id="htmlimg" title="html">
-            </div>
-        </div>
-        <div class="line-box">
+        </section>
 
-            <div class="box">
-                <img src="css.png" id="cssimg" title="css">
+        <section id="experience" aria-labelledby="experience-title">
+
+            <h2 id="experience-title">Experiência</h2>
+
+        </section>
+
+        <section id="skills" aria-labelledby="skills-title">
+
+            <h2 id="skills-title">Tecnologias</h2>
+
+            <div id="skills-container">
+                <div class="skills-content-line">
+                    <div class="skills-card">
+                        <img src="assets/download-removebg-preview (4).png" alt="Python" title="Python" loading="lazy">
+                    </div>
+
+                    <div class="skills-card">
+                        <img src="assets/javascript.png" alt="JavaScript" title="JavaScript" loading="lazy">
+                    </div>
+
+                    <div class="skills-card">
+                        <img src="assets/html.png" alt="HTML5" title="HTML5" loading="lazy">
+                    </div>
+
+                    <div class="skills-card">
+                        <img src="assets/css.png" alt="CSS3" title="CSS3" loading="lazy">
+                    </div>
+
+                    <div class="skills-card">
+                        <img src="assets/nodejs-icon.svg" alt="Node.js" title="Node.js" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="skills-content-line">
+                    <div class="skills-card">
+                        <img src="assets/figma.png" alt="Figma" title="Figma" loading="lazy">
+                    </div>
+
+                    <div class="skills-card">
+                        <img src="assets/git.png" alt="Git" title="Git" loading="lazy">
+                    </div>
+
+                    <div class="skills-card">
+                        <img src="assets/React-icon.svg.webp" alt="React" title="React" loading="lazy">
+                    </div>
+                    <div class="skills-card">
+                        <img src="assets/mongodb_original_logo_icon_146424.webp" alt="Mongodb" title="Mongodb" loading="lazy">
+                    </div>
+                </div>
             </div>
 
-            <div class="box">
-                <img src="figma.png" title="figma">
-            </div>
+        </section>
 
-            <div class="box">
-                <img src="git.png" id="gitimg" title="git">
-            </div>
-            
-            <div class="box">
-                <img src="git.png" id="gitimg" title="git">
-            </div>
-        </div>
-    </div>
-    <div id="project">
-        <h2 id="title-prod"><a name="proj">Projetos</a></h2>
-        <label>Em breve</label>
-        <!--<div class="carousel-container">
-            <button id="prev-button"><img src="seta-esquerda24px.png"></button>
-            <div class="carousel">
-                <img src="CapaPI.png" class="slider on">
-                <img src="Dandsphoto.jpg" class="slider">
-                <img src="figma.png" class="slider">
-            </div>
-            <button id="next-button"><img src="seta-direita.png"></button>
-        </div>-->
-    </div>
-    <div id="contact">
-        <h2 id="title-cont"><a name="cont">Entre em contato comigo</a></h2>
-        <div id="box-message">
-            <div id="pre-box">
-                <form>
-                    <input type="text" placeholder="Escreva sua mensagem aqui" id="message">
-                    <button><img src="mandar.png" id="send"></button>
+        <section id="projects" aria-labelledby="projects-title">
+            <h2 id="projects-title">Projetos</h2>
+            <p>Em breve, meus principais projetos estarão disponíveis aqui.</p>
+        </section>
+
+        <section id="contact" aria-labelledby="contact-title">
+
+            <h2 id="contact-title">Entre em contato comigo</h2>
+            <div id="message-box">
+                <form action="mailto:SEU_EMAIL" method="post" enctype="text/plain">
+                    <label for="message">Sua mensagem</label>
+                    <textarea id="message" name="message" placeholder="Escreva sua mensagem aqui..."
+                        required></textarea>
+
+                    <button type="submit" aria-label="Enviar mensagem">
+                        <img src="assets/mandar.png" id="send" alt="">
+                    </button>
                 </form>
             </div>
-            
-        </div>
-        <div id="sm">
-            <span class="sm2">
-                <a href="https://www.linkedin.com/in/dandaramelo"><img src="linkedin.png" class="sm"></a>
-            </span>
-            <span class="sm2">
-                <a href="https://www.behance.net/dandaramelo05"><img src="behance.png" class="sm"></a>
-            </span>
-            <span class="sm2">
-                <a href="https://github.com/dandsmelo"><img src="github.png" class="sm"></a>
-            </span>
-        </div>
-    </div>
+
+            <div id="social-links">
+                <a href="https://www.linkedin.com/in/dandaramelo" target="_blank" rel="noopener noreferrer"
+                    aria-label="LinkedIn de Dandara Melo">
+                    <img src="assets/linkedin.png" alt="" class="icon">
+                </a>
+
+                <a href="https://www.behance.net/dandaramelo05" target="_blank" rel="noopener noreferrer"
+                    aria-label="Behance de Dandara Melo">
+                    <img src="assets/behance.png" alt="" class="icon">
+                </a>
+
+                <a href="https://github.com/dandsmelo" target="_blank" rel="noopener noreferrer"
+                    aria-label="GitHub de Dandara Melo">
+                    <img src="assets/github.png" alt="" class="icon">
+                </a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer id="footer">
+        <p>&copy; 2026 Dandara Melo. Todos os direitos reservados.</p>
+    </footer>
+
 </body>
-<script src="script.js"></script>
+
 </html>
